@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{% block title %}Фильмы{% endblock %}</title>
+</head>
+<body>
+<nav>
+  <a href="{% url 'movie_list' %}">Главная</a> |
+  <a href="{% url 'movie_create' %}">Добавить фильм</a>
+</nav>
+
+{% block content %}
+{% endblock %}
+
+</body>
+</html>

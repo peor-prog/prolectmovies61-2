@@ -1,0 +1,14 @@
+{% extends "movies/base.html" %}
+
+{% block content %}
+<h2>Список фильмов</h2>
+{% for movie in object_list %}
+  <p>
+    <a href="{% url 'movie_detail' movie.id %}">
+      {{ movie.title }} ({{ movie.year }})
+    </a>
+  </p>
+{% empty %}
+  <p>Фильмов пока нет.</p>
+{% endfor %}
+{% endblock %}
